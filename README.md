@@ -10,4 +10,4 @@
 ## 지원 기기
 *키보드와 마우스가 있는 모든 기기에서 지원됩니다.* 터치 지원은 안됩니다.
 ## 링크
-[게임 플레이](https://bong18.github.io/steal-the-car)
+[게임 플레이](https://bongborobong0117.github.io/steal-the-car)
